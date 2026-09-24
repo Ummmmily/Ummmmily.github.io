@@ -1,0 +1,10 @@
+.DS_Store
+.vercel/
+.env
+.env.*
+node_modules/
+__pycache__/
+.cache/
+artifacts/
+*.log
+*.pdf
