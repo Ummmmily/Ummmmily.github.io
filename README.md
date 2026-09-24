@@ -20,7 +20,7 @@ Open `http://127.0.0.1:8000`. If working on a remote machine, use a private SSH 
 
 ## Files
 
-- `site/index.html`: biography, interests, experience, publications, education and service.
+- `site/index.html`: biography, profile icons, experience, publications, education and service.
 - `site/styles.css`: responsive layout, keyboard focus, reduced-motion and print styles.
 - `site/assets/yewen.jpg`: supplied original portrait.
 - `vercel.json`: static output directory and response headers. **This file does not enable authentication.**

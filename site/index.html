@@ -16,7 +16,6 @@
     <header class="site-header wrap">
       <a class="wordmark" href="#about" aria-label="Yewen Wang, back to introduction">yw<span aria-hidden="true">.</span></a>
       <nav aria-label="Main navigation">
-        <a href="#research">Research</a>
         <a href="#experience">Experience</a>
         <a href="#publications">Publications</a>
       </nav>
@@ -30,41 +29,37 @@
           <p class="role">Principal Applied Scientist <span class="role-divider">/</span> Oracle GenAI</p>
           <p class="bio">I build learning systems that connect research with real-world applications. My work focuses on <strong>language model post-training, LLM agents, and agentic RAG</strong>, with a foundation in graph machine learning.</p>
           <p class="bio">I received my Ph.D. in Computer Science from <strong>UCLA</strong>, advised by Prof. Yizhou Sun, and my B.E. in Automation from <strong>Tsinghua University</strong>. Previously, I was an Applied Scientist at Amazon.</p>
-          <div class="social-links" aria-label="Contact and profiles">
-            <a class="email-link" href="mailto:wyw10804@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
-            <a href="https://scholar.google.com/citations?user=Gdfsay0AAAAJ">Scholar <span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/Ummmmily">GitHub <span aria-hidden="true">↗</span></a>
-            <a href="https://www.linkedin.com/in/wyw10804">LinkedIn <span aria-hidden="true">↗</span></a>
-          </div>
         </div>
         <figure class="portrait">
           <img src="assets/yewen.jpg" alt="Yewen Wang holding a camera on a beach near the Golden Gate Bridge" width="824" height="851" fetchpriority="high">
-          <figcaption><span class="location-dot" aria-hidden="true"></span> Santa Clara, California</figcaption>
+          <figcaption>
+            <div class="social-icons" role="group" aria-label="Contact and profiles">
+              <a href="mailto:wyw10804@gmail.com" aria-label="Email Yewen Wang" title="Email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <rect x="3" y="5" width="18" height="14" rx="2"/>
+                  <path d="m3 6 9 7 9-7"/>
+                </svg>
+              </a>
+              <a href="https://scholar.google.com/citations?user=Gdfsay0AAAAJ" aria-label="Google Scholar" title="Google Scholar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="m2 9 10-5 10 5-10 5-10-5Z"/>
+                  <path d="M6 11v6c3.5 2.7 8.5 2.7 12 0v-6M22 9v7"/>
+                </svg>
+              </a>
+              <a href="https://github.com/Ummmmily" aria-label="GitHub" title="GitHub">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                  <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/wyw10804" aria-label="LinkedIn" title="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                  <path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96C2 21.32 2.69 22 3.55 22h16.9c.86 0 1.55-.68 1.55-1.52V3.52C22 2.68 21.31 2 20.45 2ZM7.93 18.75H4.98V9.2h2.95v9.55ZM6.45 7.9a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42Zm12.3 10.85H15.8V14.1c0-1.11-.02-2.54-1.55-2.54-1.55 0-1.79 1.21-1.79 2.46v4.73H9.51V9.2h2.83v1.3h.04c.4-.75 1.36-1.55 2.8-1.55 2.99 0 3.57 1.96 3.57 4.51v5.29Z"/>
+                </svg>
+              </a>
+            </div>
+            <span class="portrait-location"><span class="location-dot" aria-hidden="true"></span> Santa Clara, California</span>
+          </figcaption>
         </figure>
-      </section>
-
-      <section id="research" class="section" aria-labelledby="research-title">
-        <div class="section-heading">
-          <h2 id="research-title">Research interests</h2>
-          <span class="section-note">From learning methods to working systems</span>
-        </div>
-        <div class="research-grid">
-          <article class="research-topic">
-            <span class="topic-number" aria-hidden="true">01</span>
-            <h3>Learning efficient models</h3>
-            <p>Post-training and on-policy distillation for capable, efficient language models.</p>
-          </article>
-          <article class="research-topic">
-            <span class="topic-number" aria-hidden="true">02</span>
-            <h3>Agents that reason &amp; act</h3>
-            <p>LLM agents, retrieval-augmented generation, and evaluation for enterprise applications.</p>
-          </article>
-          <article class="research-topic">
-            <span class="topic-number" aria-hidden="true">03</span>
-            <h3>Learning from structure</h3>
-            <p>Graph representation learning, adaptive graph filters, and scalable GNN training.</p>
-          </article>
-        </div>
       </section>
 
       <section id="experience" class="section" aria-labelledby="experience-title">
