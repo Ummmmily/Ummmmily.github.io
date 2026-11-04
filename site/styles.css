@@ -61,10 +61,11 @@ h1 { font-size: clamp(3.1rem, 5.6vw, 4.5rem); line-height: 1.16; letter-spacing:
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; margin-bottom: 20px; }
 h2 { font-size: 1.75rem; line-height: 1.3; letter-spacing: -.035em; }
 .section-link { color: var(--green); font-size: .84rem; white-space: nowrap; }
-.timeline { display: grid; gap: 20px; }
-.timeline-row { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 30px; }
 .date { color: var(--muted); font-size: .85rem; padding-top: 3px; font-variant-numeric: tabular-nums; }
-.timeline-row h3 { font-size: 1.1rem; }
+/* Experience entries: title, position, then date (matches education entries) */
+.experience-entry + .experience-entry { margin-top: 24px; }
+.experience-entry h3 { font-size: .98rem; }
+.experience-entry .date { padding-top: 0; margin-top: 2px; }
 .organization-detail { color: var(--muted); margin-left: 6px; font-weight: 400; font-size: .92rem; }
 .position { font-size: .95rem; color: var(--green); margin-top: 2px; }
 .publication-list { list-style: none; padding: 0; margin: 0; }
@@ -83,6 +84,8 @@ h2 { font-size: 1.75rem; line-height: 1.3; letter-spacing: -.035em; }
 .award { display: inline-block; color: var(--green); background: var(--tint); border: 1px solid #d5dfd0; padding: 1px 8px; border-radius: 2px; margin-top: 10px; font-size: .75rem; }
 .background-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; }
 .background-grid h2 { margin-bottom: 26px; }
+/* Right column stacks Education above Academic Service */
+.background-stack section + section { margin-top: 48px; }
 .education-entry + .education-entry { margin-top: 24px; }
 .education-entry .date { margin-bottom: 5px; }
 .education-entry h3, .service-entry h3 { font-size: .98rem; }
@@ -97,7 +100,6 @@ h2 { font-size: 1.75rem; line-height: 1.3; letter-spacing: -.035em; }
   .wrap { width: calc(100% - 56px); }
   .intro { grid-template-columns: minmax(0, 1fr) 210px; gap: 35px; padding-block: 44px; }
   h1 { font-size: 3.35rem; }
-  .timeline-row { grid-template-columns: 160px minmax(0, 1fr); gap: 24px; }
   .background-grid { gap: 35px; }
 }
 
@@ -117,8 +119,6 @@ h2 { font-size: 1.75rem; line-height: 1.3; letter-spacing: -.035em; }
   .section { padding-block: 26px 29px; }
   .section-heading { align-items: flex-start; flex-wrap: wrap; gap: 8px; margin-bottom: 19px; }
   h2 { font-size: 1.6rem; }
-  .timeline { gap: 20px; }
-  .timeline-row { grid-template-columns: 1fr; gap: 5px; }
   .date { font-size: .8rem; }
   .publication { grid-template-columns: 1fr; gap: 9px; padding-block: 23px; }
   .publication-venue { flex-direction: row; align-items: baseline; gap: 10px; }
@@ -126,6 +126,7 @@ h2 { font-size: 1.75rem; line-height: 1.3; letter-spacing: -.035em; }
   .authors { font-size: .85rem; }
   .background-grid { grid-template-columns: 1fr; gap: 35px; }
   .background-grid h2 { margin-bottom: 22px; }
+  .background-stack section + section { margin-top: 35px; }
   .site-footer { font-size: .76rem; }
 }
 
@@ -147,7 +148,7 @@ h2 { font-size: 1.75rem; line-height: 1.3; letter-spacing: -.035em; }
   h1 { font-size: 3rem; }
   .section { padding-block: 20px; }
   .section-heading { margin-bottom: 16px; }
-  .publication, .timeline-row, .education-entry, .service-entry { break-inside: avoid; }
+  .publication, .experience-entry, .education-entry, .service-entry { break-inside: avoid; }
   .publication { padding-block: 12px; }
   a { text-decoration: none; }
 }
