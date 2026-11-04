@@ -84,8 +84,6 @@ h2 { font-size: 1.75rem; line-height: 1.3; letter-spacing: -.035em; }
 .award { display: inline-block; color: var(--green); background: var(--tint); border: 1px solid #d5dfd0; padding: 1px 8px; border-radius: 2px; margin-top: 10px; font-size: .75rem; }
 .background-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; }
 .background-grid h2 { margin-bottom: 26px; }
-/* Right column stacks Education above Academic Service */
-.background-stack section + section { margin-top: 48px; }
 .education-entry + .education-entry { margin-top: 24px; }
 .education-entry .date { margin-bottom: 5px; }
 .education-entry h3, .service-entry h3 { font-size: .98rem; }
@@ -126,7 +124,6 @@ h2 { font-size: 1.75rem; line-height: 1.3; letter-spacing: -.035em; }
   .authors { font-size: .85rem; }
   .background-grid { grid-template-columns: 1fr; gap: 35px; }
   .background-grid h2 { margin-bottom: 22px; }
-  .background-stack section + section { margin-top: 35px; }
   .site-footer { font-size: .76rem; }
 }
 
