@@ -85,7 +85,7 @@ h2 { font-size: 1.75rem; line-height: 1.3; letter-spacing: -.035em; }
 .background-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; }
 .background-grid h2 { margin-bottom: 26px; }
 .education-entry + .education-entry { margin-top: 24px; }
-.education-entry .date { margin-bottom: 5px; }
+.education-entry .date { padding-top: 0; margin-top: 2px; }
 .education-entry h3, .service-entry h3 { font-size: .98rem; }
 .education-entry p:not(.date), .service-entry p { font-size: .92rem; color: var(--muted); margin-top: 4px; }
 .education-entry .small-detail { font-size: .84rem; }
