@@ -98,6 +98,12 @@ h2 { font-size: 1.9rem; line-height: 1.3; letter-spacing: -.035em; }
 .site-footer a { text-decoration: none; padding-block: 8px; }
 .site-footer a:hover { text-decoration: underline; }
 
+/* Mid widths: half-width columns are too narrow for a date column, so stack date above title */
+@media (max-width: 1000px) {
+  .experience-entry, .education-entry { display: block; }
+  .experience-entry .date, .education-entry .date { padding-top: 0; margin-bottom: 2px; }
+}
+
 @media (max-width: 850px) {
   .wrap { width: calc(100% - 48px); }
   .intro { grid-template-columns: minmax(0, 1fr) 210px; gap: 35px; padding-block: 44px; }
