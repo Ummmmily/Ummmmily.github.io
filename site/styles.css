@@ -109,9 +109,6 @@ h2 { font-size: 1.9rem; line-height: 1.3; letter-spacing: -.035em; }
   .intro { grid-template-columns: minmax(0, 1fr) 210px; gap: 35px; padding-block: 44px; }
   h1 { font-size: 3.35rem; }
   .background-grid { gap: 28px; }
-  /* Half-width columns are too narrow for a date column: stack date above title */
-  .experience-entry, .education-entry { display: block; }
-  .experience-entry .date, .education-entry .date { padding-top: 0; margin-bottom: 2px; }
 }
 
 @media (max-width: 620px) {
