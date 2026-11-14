@@ -92,7 +92,7 @@ h2 { font-size: 1.9rem; line-height: 1.3; letter-spacing: -.035em; }
 .education-entry + .education-entry { margin-top: 24px; }
 .education-entry h3, .service-entry h3 { font-size: 1.08rem; }
 .education-entry p:not(.date), .service-entry p { font-size: 1.02rem; color: var(--muted); margin-top: 4px; }
-.education-entry p.small-detail { font-size: .92rem; }
+.education-entry p.small-detail { font-size: .86rem; }
 .service-entry + .service-entry { margin-top: 17px; }
 .site-footer { display: flex; align-items: center; justify-content: space-between; padding-block: 0 32px; color: var(--muted); font-size: .88rem; }
 .site-footer a { text-decoration: none; padding-block: 8px; }
