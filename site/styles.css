@@ -41,7 +41,7 @@ nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px 28px; 
 nav a { white-space: nowrap; }
 nav a { padding-block: 6px; color: var(--muted); font-size: 1rem; text-decoration: none; }
 nav a:hover { text-decoration: underline; }
-.intro { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 70px; padding-block: 56px 48px; align-items: center; }
+.intro { display: grid; grid-template-columns: minmax(0, 1fr) 215px; gap: 70px; padding-block: 56px 48px; align-items: center; }
 .eyebrow { color: var(--green); font-size: .75rem; font-weight: 600; letter-spacing: .17em; }
 h1 { font-size: clamp(3.1rem, 5.6vw, 4.5rem); line-height: 1.16; letter-spacing: -.045em; margin-block: 13px 15px; }
 .accent { color: var(--green); }
